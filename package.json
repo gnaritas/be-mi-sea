@@ -1,0 +1,9 @@
+{
+  "name": "be-mi-sea",
+  "version": "1.0.0",
+  "description": "Bé Mi — Vietnamese sandwich bar, 90 Yesler Way, Seattle WA — static site + contact relay",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
